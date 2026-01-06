@@ -1,0 +1,81 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #6f42c1, #845ef7);
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #845ef7, #9775fa);
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 span {
+  color: #ffd43b;
+}
+
+/* Foto Profil */
+.img-profile {
+  width: 280px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Skill Image */
+.skill-img {
+  display: block;
+  margin: 0 auto 15px auto;
+  width: 80px;
+}
+
+/* Project Image */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Section */
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background: #845ef7;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer */
+footer {
+  background: #212529;
+  color: white;
+}
